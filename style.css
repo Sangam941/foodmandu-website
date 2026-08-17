@@ -33,6 +33,9 @@ nav button:active{
 
 /* main page styling start */
 
+main{
+    overflow: hidden;
+}
 main .hero{
     height: 90vh;
     /* border: 2px solid red; */
@@ -74,7 +77,7 @@ main .hero{
 
 /* banner starts here */
 article {
-    width: 100vw;
+    width: 100%;
     padding: 80px 0px;
     display: flex;
     justify-content: center;
@@ -96,7 +99,7 @@ article  img{
 /* menu time */
 
 .menu{
-    width: 100vw;
+    width: 100%;
     padding: 80px 0px;
 }
 
@@ -275,7 +278,7 @@ footer .info1{
     }
 }
 
-@media screen and (max-width:500px) {
+@media screen and (max-width:600px) {
     .menu .grid{
         display: grid;
         margin: auto;
@@ -286,8 +289,8 @@ footer .info1{
         height: 250px;
     }
 
-    .banner img{
-
+    header nav{
+        padding: 15px 30px;
     }
     
 }
