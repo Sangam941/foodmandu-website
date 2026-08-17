@@ -37,7 +37,7 @@ main{
     overflow: hidden;
 }
 main .hero{
-    height: 90vh;
+    height: 630px;
     /* border: 2px solid red; */
     background-image: url('image/bgimae.webp');
     background-repeat: no-repeat;
