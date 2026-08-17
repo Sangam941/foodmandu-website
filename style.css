@@ -36,7 +36,7 @@ nav button:active{
 main .hero{
     height: 90vh;
     /* border: 2px solid red; */
-    background-image: url('/image/bgimae.webp');
+    background-image: url('image/bgimae.webp');
     background-repeat: no-repeat;
     background-size: cover;
 
@@ -134,7 +134,7 @@ article  img{
 main .banner2{
     height: 150px;
     width: 100%;
-    background-image: url('/image/banner2.png');
+    background-image: url('image/banner2.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
