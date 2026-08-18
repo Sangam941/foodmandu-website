@@ -164,6 +164,8 @@ main .banner2{
     text-align: center;
     gap: 20px;
     color: white;
+    position: relative;
+    z-index: 10;
 }
 
 .inside-box button{
